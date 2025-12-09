@@ -1,0 +1,8 @@
+int main () {
+int a , b ;
+cout << "Hello" ;
+x = a + b ;
+y = a * b ;
+z = a / 9 ;
+return 0 ;
+}

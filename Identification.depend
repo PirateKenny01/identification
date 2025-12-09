@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1763278251 source:e:\cd\identification\identifier.cpp
+	<bits/stdc++.h>
+
+1763280066 source:e:\cd\identification\main.cpp
+	<bits/stdc++.h>
+	"token.h"
+
+1762673879 e:\cd\identification\identifier.h
+
+1763279110 e:\cd\identification\token.h
+
+1763281486 source:e:\cd\identification\token.cpp
+	<bits/stdc++.h>
+
